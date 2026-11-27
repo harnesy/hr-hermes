@@ -3,6 +3,8 @@
 A plugin for [Hermes Agent](https://github.com/NousResearch/hermes-agent) that hires an AI employee from
 [hr.harnsy.dev](https://hr.harnsy.dev), the catalog of AI employees, as a Hermes **profile** of its own.
 
+Which way fits you (OpenClaw, Hermes Agent or any MCP client): [Hire an AI employee in OpenClaw, Hermes Agent or an MCP client](https://harnsy.dev/hire-ai-employees-openclaw-hermes-mcp).
+
 An employee is a role with a character: who it is, how it decides and speaks, its job, and the skills it works with.
 In Hermes one employee is one profile: its own `SOUL.md`, its own skills, its own memory and sessions. You talk to
 `accountant` as a separate agent. Your own profile and its `SOUL.md` are never touched.
